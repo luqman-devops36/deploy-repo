@@ -32,3 +32,8 @@ while True:
 
     else:
         print("Invalid Choice")
+        a=3
+        b=4
+        print(a+b)
+
+        
